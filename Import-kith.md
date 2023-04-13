@@ -13,3 +13,23 @@ const kith = require('kith');
 
 const pass = new kith();
 ```
+
+**NOTE:**
+
+Code examples below don't use console.log() to print out the value.
+So, if you are copy and pasting the code make sure to console.log() the value.
+
+Some ways to console.log() the values are:
+
+```js
+const pass = new kith();
+
+console.log(pass.test('abc'));
+```
+
+```js
+const pass = new kith();
+const test = pass.test('abc');
+
+console.log(test);
+```
