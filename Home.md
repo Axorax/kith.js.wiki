@@ -1,6 +1,7 @@
 Hey there! Welcome to the kith.js wiki
 
 What is kith.js?
+
 kith.js is a JavaScript library that allows you to check the strength of a password. It returns a score and much more as a dictionary. You can add a reject score and if the password has a score less than the rejection score, then it will return rejected as true. It also allows you to generate random passwords.
 
 Install kith.js
