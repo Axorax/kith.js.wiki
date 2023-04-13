@@ -14,6 +14,8 @@ const kith = require('kith');
 const pass = new kith();
 ```
 
+---
+
 **NOTE:**
 
 Code examples below don't use console.log() to print out the value.
