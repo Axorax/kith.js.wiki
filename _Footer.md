@@ -1,0 +1,1 @@
+**<p align="center"><a href="https://www.patreon.com/axorax">support kith.js</a></p>**
