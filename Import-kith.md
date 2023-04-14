@@ -18,7 +18,7 @@ const pass = new kith();
 
 **NOTE:**
 
-Code examples below don't use console.log() to print out the value.
+A lot of the code examples don't use console.log() to print out the value.
 So, if you are copy and pasting the code make sure to console.log() the value.
 
 Some ways to console.log() the values are:
