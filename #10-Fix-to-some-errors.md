@@ -1,4 +1,4 @@
-Fix to `SyntaxError: Cannot use import statement outside a module`
+#### • Fix to `SyntaxError: Cannot use import statement outside a module`
 
 Go to the `package.json` file for the project that you made. It should look something like this:
 
