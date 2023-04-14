@@ -39,7 +39,11 @@ console.log(pass.test('abc'));
 
 * [Add new check while keeping the existing ones](https://github.com/Axorax/kith.js/wiki/Add-new-check-while-keeping-the-existing-ones)
 
+* [Fix: Cannot use import statement outside a module](https://github.com/Axorax/kith.js/wiki/Fix:-Cannot-use-import-statement-outside-a-module)
+
 </details>
+
+---
 
 **Links**
 
