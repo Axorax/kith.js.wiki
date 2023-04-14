@@ -1,5 +1,13 @@
 ```js
 const pass = new kith();
 
-pass.generate(10); // length = 10
+const gen = pass.generate(10); // length = 10
+
+console.log(gen);
+```
+
+output:
+
+```js
+APsul2@t*UD
 ```
