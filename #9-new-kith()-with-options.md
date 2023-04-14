@@ -1,4 +1,4 @@
-#### Common list
+#### • Common list
 
 Allows you to provide a list of common passwords that will automatically get rejected (will return rejected as true) when tested.
 
@@ -15,7 +15,7 @@ const pass = new kith({
 });
 ```
 
-#### Change minimum length of password
+#### • Change minimum length of password
 
 ```js
 const pass = new kith({
@@ -23,7 +23,7 @@ const pass = new kith({
 });
 ```
 
-#### Add reject score
+#### • Add reject score
 
 If the score is less than a certain amount then it will return rejected as true
 
@@ -33,7 +33,7 @@ const pass = new kith({
 });
 ```
 
-#### Change checks entirely
+#### • Change checks entirely
 
 ```js
 const pass = new kith({
