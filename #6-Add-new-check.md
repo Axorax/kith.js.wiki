@@ -15,22 +15,6 @@ output:
 
 ```js
 {
-  score: 20,
-  checks: {
-    length: false,
-    repeated: false,
-    symbols: false,
-    uppercase: false,
-    lowercase: true,
-    numbers: false,
-    checkName: false
-  },
-  rejected: false
-}
-
-PC@DESKTOP-GM9A49E MINGW64 ~/Downloads/kith test
-$ node index
-{
   score: 80,
   checks: {
     length: true,
